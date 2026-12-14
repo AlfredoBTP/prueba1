@@ -1,0 +1,13 @@
+# Entornos virtuales
+.venv/
+venv/
+*-venv/
+
+# Caché de Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Sistema operativo y variables secretas
+.DS_Store
+.env
